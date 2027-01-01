@@ -21,7 +21,7 @@ dependencies:
   sqlite3: ^3.7.1
   sqlite3_flutter_libs: ^0.6.0+eol
   path: ^1.9.1
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   # 只留给旧版数据的迁移用（v1 之前是 sembast），新数据一律进 SQLite
   sembast: ^3.9.0
 
