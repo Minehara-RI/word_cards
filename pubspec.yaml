@@ -27,7 +27,7 @@ dependencies:
 
   # 联网与摘要：API 直连生成 + 缓存键与卡片 id 的 sha256
   http: ^1.6.0
-  crypto: ^3.0.7
+  crypto: ^3.0.8
 
   # 复习算法（FSRS-6）
   fsrs: ^2.0.1
