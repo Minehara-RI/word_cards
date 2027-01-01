@@ -37,7 +37,7 @@ dependencies:
   ffi: ^2.2.0
 
   # 杂项：稳定 id、翻页提示音、导出时选保存位置
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   audioplayers: ^6.8.1
   file_selector: ^1.1.0
 
