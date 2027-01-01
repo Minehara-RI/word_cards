@@ -23,7 +23,7 @@ dependencies:
   path: ^1.9.1
   path_provider: ^2.1.6
   # 只留给旧版数据的迁移用（v1 之前是 sembast），新数据一律进 SQLite
-  sembast: ^3.9.0
+  sembast: ^3.10.3+1
 
   # 联网与摘要：API 直连生成 + 缓存键与卡片 id 的 sha256
   http: ^1.6.0
